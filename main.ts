@@ -19,8 +19,6 @@
 // above and saves it as entry.txt, nothing more — no input is read,
 // no choice is made here, the writing happened before this program
 // ever runs.
-//
-// Revised once: a single-line touch-up after the kit check, recipe untouched.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
